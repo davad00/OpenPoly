@@ -1,0 +1,18 @@
+[package]
+name = "openpoly-thumbs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+openpoly-core.workspace = true
+image.workspace = true
+openpoly-preview3d = { path = "../openpoly-preview3d" }
+blake3.workspace = true
+rayon.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

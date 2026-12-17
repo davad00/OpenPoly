@@ -1,0 +1,23 @@
+[package]
+name = "openpoly-mcp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "openpoly-mcp"
+path = "src/main.rs"
+
+[dependencies]
+openpoly-core.workspace = true
+openpoly-index.workspace = true
+openpoly-search.workspace = true
+openpoly-dcc.workspace = true
+openpoly-gen-texture.workspace = true
+openpoly-gen-model.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

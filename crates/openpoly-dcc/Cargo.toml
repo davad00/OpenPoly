@@ -1,0 +1,20 @@
+[package]
+name = "openpoly-dcc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+openpoly-core.workspace = true
+openpoly-index.workspace = true
+zip.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+regex.workspace = true
+rusqlite.workspace = true
+tempfile.workspace = true
+
+[dev-dependencies]

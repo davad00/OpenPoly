@@ -1,0 +1,28 @@
+# cargo-about configuration. Regenerate THIRD-PARTY-NOTICES.html with:
+#   cargo about generate about.hbs -o THIRD-PARTY-NOTICES.html
+accepted = [
+    "MIT",
+    "MIT-0",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "Zlib",
+    "Unicode-3.0",
+    "Unicode-DFS-2016",
+    "CC0-1.0",
+    "BSL-1.0",
+    "0BSD",
+    "Unlicense",
+    "CDLA-Permissive-2.0",
+    "OpenSSL",
+    "bzip2-1.0.6",
+    "NCSA",
+]
+targets = ["x86_64-pc-windows-msvc"]
+ignore-build-dependencies = false
+ignore-dev-dependencies = true
+# Our own crates (publish = false) are not third-party; LICENSE covers them.
+private = { ignore = true }
+workarounds = ["ring", "rustls"]

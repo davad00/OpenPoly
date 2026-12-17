@@ -1,0 +1,68 @@
+[workspace]
+members = ["crates/*"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+license = "LicenseRef-PolyForm-Noncommercial-1.0.0"
+publish = false
+
+[workspace.dependencies]
+gpui = { git = "https://github.com/zed-industries/gpui", rev = "72729192efec27c9f1072f5fba3c272dc38ee2fa" }
+gpui_platform = { git = "https://github.com/zed-industries/gpui", rev = "72729192efec27c9f1072f5fba3c272dc38ee2fa" }
+rusqlite = { version = "0.37", features = ["bundled"] }
+walkdir = "2"
+notify = "8"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp", "tiff", "hdr", "exr", "rayon"] }
+axum = "0.8"
+tokio = { version = "1", features = ["full"] }
+tokio-util = { version = "0.7", features = ["codec"] }
+futures = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rust-ini = "0.21"
+percent-encoding = "2"
+trash = "5"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_System_Threading", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging", "Win32_Security"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+tracing-appender = "0.2"
+thiserror = "2"
+anyhow = "1"
+gltf = "1"
+tobj = "4"
+crossbeam-channel = "0.5"
+arc-swap = "1"
+indexmap = "2"
+blake3 = "1"
+rayon = "1"
+uuid = { version = "1", features = ["v4"] }
+dunce = "1"
+regex = "1"
+chrono = "0.4"
+async-channel = "2"
+lru = "0.12"
+tempfile = "3"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json"] }
+openpoly-core = { path = "crates/openpoly-core" }
+openpoly-index = { path = "crates/openpoly-index" }
+openpoly-search = { path = "crates/openpoly-search" }
+openpoly-thumbs = { path = "crates/openpoly-thumbs" }
+openpoly-fileops = { path = "crates/openpoly-fileops" }
+openpoly-server = { path = "crates/openpoly-server" }
+openpoly-dcc = { path = "crates/openpoly-dcc" }
+openpoly-preview3d = { path = "crates/openpoly-preview3d" }
+openpoly-online = { path = "crates/openpoly-online" }
+openpoly-online-public = { path = "crates/openpoly-online-public" }
+openpoly-semantic = { path = "crates/openpoly-semantic" }
+openpoly-sync = { path = "crates/openpoly-sync" }
+openpoly-gen-texture = { path = "crates/openpoly-gen-texture" }
+openpoly-gen-model = { path = "crates/openpoly-gen-model" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 16
+debug = false

@@ -1,0 +1,29 @@
+[package]
+name = "openpoly-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+openpoly-core.workspace = true
+openpoly-index.workspace = true
+openpoly-search.workspace = true
+openpoly-thumbs.workspace = true
+openpoly-fileops.workspace = true
+openpoly-dcc.workspace = true
+openpoly-online.workspace = true
+axum.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+futures.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+percent-encoding.workspace = true
+
+[dev-dependencies]
+reqwest.workspace = true
+tempfile.workspace = true

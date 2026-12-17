@@ -1,0 +1,9 @@
+schema_version = "1.0.0"
+id = "openpoly_drop"
+version = "1.0.0"
+name = "OpenPoly Drop Importer"
+tagline = "Import assets dragged from OpenPoly"
+maintainer = "OpenPoly contributors"
+type = "add-on"
+blender_version_min = "4.2.0"
+license = ["SPDX:LicenseRef-PolyForm-Noncommercial-1.0.0"]
